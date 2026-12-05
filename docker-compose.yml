@@ -1,0 +1,14 @@
+services:
+  build-predictor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: cicd-build-predictor:latest
+    container_name: cicd-build-predictor
+    volumes:
+      - ./test/input:/input/data
+      - ./test/output:/output
+    environment:
+      INPUT_PATH: /input/data/cicd_build_test_data.csv
+      OUTPUT_PATH: /output/predictions.csv
+    restart: "no"

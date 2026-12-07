@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = 'UmmaraAmin-byte/cicd-build-predictor:latest'
+        DOCKER_IMAGE = 'ummara11/cicd-build-predictor:latest'
     }
 
     stages {
